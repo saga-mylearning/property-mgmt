@@ -1,0 +1,36 @@
+{
+  "name": "property-management-portal",
+  "version": "1.0.0",
+  "description": "Property/Society Management Portal with Google Auth, Firebase, and Google Drive integration",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "express-session": "^1.17.3",
+    "passport": "^0.6.0",
+    "passport-google-oauth20": "^2.0.0",
+    "firebase-admin": "^12.0.0",
+    "googleapis": "^131.0.0",
+    "dotenv": "^16.4.0",
+    "ejs": "^3.1.9",
+    "express-ejs-layouts": "^2.5.1",
+    "multer": "^1.4.5-lts.1",
+    "moment": "^2.30.1",
+    "connect-flash": "^0.1.1",
+    "method-override": "^3.0.0",
+    "bcryptjs": "^2.4.3",
+    "uuid": "^9.0.1",
+    "compression": "^1.7.4",
+    "helmet": "^7.1.0",
+    "express-rate-limit": "^7.1.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
